@@ -1,0 +1,40 @@
+name: Translation
+description: Send a translation, or part of one
+title: "[Translation] <Language>: <Listing>"
+labels: ["translation"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: As the game names it, for example "German (Deutsch)"
+    validations:
+      required: true
+  - type: input
+    id: listings
+    attributes:
+      label: Listings
+      description: Which mods this covers
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The name you'd like to be credited under
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files and notes
+      description: Attach a .zip of your files, and add anything we should know (lines you weren't sure of, text that didn't fit)
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Permission
+      options:
+        - label: This translation may ship in the Heritage Pack's listings and be updated by later translators, with my credit kept.
+          required: true
